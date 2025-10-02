@@ -1,0 +1,14 @@
+# Conteúdo do arquivo .gitignore
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Node/React Native
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Logs
+*.log
